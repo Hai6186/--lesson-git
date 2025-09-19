@@ -1,2 +1,2 @@
 #readme
-hgkgghuhi
+folling content is about repository setting
